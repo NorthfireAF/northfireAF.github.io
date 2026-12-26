@@ -1,0 +1,66 @@
+@font-face { font-family: Sora; src: url(sora.woff2) format("woff2"); font-weight: 100 800; font-display: swap }
+:root { color-scheme: dark; --page: #04060c; --ink: #eef2fa; --soft: #aab6cc; --line: #202a3f; --glow: #46f5b0 }
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 17px/1.6 Sora, system-ui, sans-serif }
+a { color: inherit; text-underline-offset: 4px; text-decoration-color: var(--glow) }
+:focus-visible { outline: 2px solid var(--glow); outline-offset: 4px; border-radius: 6px }
+img { display: block; max-width: 100%; height: auto }
+h1, h2 { font-weight: 200; line-height: 1.12; letter-spacing: -.02em; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(2.6rem, 6.4vw, 4.9rem) }
+h2 { font-size: clamp(1.9rem, 4vw, 3rem) }
+p { margin: 0; text-wrap: pretty }
+.wide { width: min(1120px, 100% - 40px); margin-inline: auto }
+header { position: absolute; inset: 0 0 auto; z-index: 2 }
+header .wide { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 20px }
+.name { display: flex; align-items: center; gap: 12px; font-weight: 600; text-decoration: none }
+.name img { width: 40px; border-radius: 11px }
+nav { display: flex; gap: 24px; font-size: 15px }
+nav a { text-decoration: none; padding: 10px 0 }
+nav a:hover { text-decoration: underline; text-decoration-color: var(--glow) }
+
+.hero { position: relative; overflow: hidden; background: linear-gradient(#0a1024, var(--page)) }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100% }
+.hero::after { content: ""; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(transparent, var(--page)) }
+.hero .wide { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr 1fr; gap: 64px; align-items: center; min-height: min(900px, 100svh); padding-block: 116px 72px }
+.hero h1, .hero p { text-shadow: 0 1px 22px #04060ccc, 0 0 4px #04060c99 }
+.lead { font-size: 1.15rem; max-width: 34ch; margin-top: 22px }
+.soon { margin-top: 28px; color: var(--glow); font-weight: 600; transition: color .8s }
+.skies { margin-top: 44px }
+.skies p { font-size: 15px }
+.skies div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px }
+.skies button { font: inherit; font-size: 14px; color: var(--ink); background: #04060c99; border: 1px solid #ffffff40; border-radius: 99px; padding: 9px 15px; min-height: 44px; cursor: pointer }
+.skies button:hover { border-color: #fff }
+.skies button[aria-pressed=true] { background: var(--ink); color: #04060c; border-color: var(--ink) }
+
+.phone { width: min(320px, 78vw); justify-self: center; border-radius: 34px; border: 1px solid #36425e; box-shadow: 0 30px 80px #000a }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; padding-block: 64px }
+.row.flip .phone { order: -1 }
+.row p { color: var(--soft); max-width: 44ch; margin-top: 18px }
+.pro { border-block: 1px solid var(--line); background: #070b16; margin-top: 48px; padding-block: 72px 40px }
+.pro .intro { max-width: 60ch }
+.pro .intro p { color: var(--soft); margin-top: 18px }
+.list { columns: 2; column-gap: 72px; list-style: none; padding: 0; margin: 40px 0 0 }
+.list li { break-inside: avoid; padding: 14px 0; border-top: 1px solid var(--line); color: var(--soft) }
+.list b { display: block; color: var(--ink); font-weight: 600 }
+.calm { padding-block: 96px }
+.calm p { color: var(--soft); margin-top: 18px; max-width: 60ch }
+.calm a { color: var(--ink) }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 15px }
+footer .wide { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 32px }
+footer a { overflow-wrap: anywhere }
+
+.policy { max-width: 68ch; padding-block: 128px 88px }
+.policy h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin-bottom: 28px }
+.policy h2 { font-size: 1.15rem; font-weight: 600; letter-spacing: 0; margin: 40px 0 10px }
+.policy p { color: #c5cede; margin-bottom: 14px; overflow-wrap: anywhere }
+
+@media (max-width: 800px) {
+  .hero .wide, .row { grid-template-columns: 1fr; gap: 44px }
+  .hero .wide { padding-block: 116px 56px }
+  .row { padding-block: 44px }
+  .row.flip .phone { order: 0 }
+  .list { columns: 1 }
+  nav .extra { display: none }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { transition: none !important } }

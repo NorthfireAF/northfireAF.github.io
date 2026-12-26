@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northglow: a calm home screen for one thumb</title>
+<meta name="description" content="Northglow is a one-handed home screen for Android. Your next event, your apps and a living sky.">
+<meta property="og:title" content="Northglow">
+<meta property="og:description" content="A calm home screen for one thumb.">
+<meta property="og:image" content="share.png">
+<meta name="theme-color" content="#04060c">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wide">
+  <a class="name" href="./"><img src="icon.png" alt="" width="40" height="40">Northglow</a>
+  <nav aria-label="Main"><a class="extra" href="#how">How it works</a><a href="#pro">Pro</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main>
+<section class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wide">
+    <div>
+      <h1>A calm home screen for one thumb</h1>
+      <p class="lead">A clock, a few apps, and up to three lines that matter right now. All under a sky that changes with your day.</p>
+      <p class="soon" id="soon">Coming soon to Google Play</p>
+      <div class="skies" id="skies" hidden>
+        <p id="now"></p>
+        <div role="group" aria-label="Choose a sky"></div>
+      </div>
+    </div>
+    <img class="phone" src="home.webp" width="720" height="1280" alt="Northglow's home screen in the evening: a large clock, seven white icons down the right side, and one line saying Dinner with Sam at 19:30.">
+  </div>
+</section>
+
+<div class="wide" id="how">
+  <section class="row">
+    <div><h2>Every app, one flick away</h2><p>Flick up and in from the glowing corner and your apps fan out around your thumb. Slide to a letter, then let go on the app. It works for left and right hands, and you can swipe up to search.</p></div>
+    <img class="phone" loading="lazy" src="fan.webp" width="720" height="1280" alt="Apps fanned out in an arc around the bottom right corner, with letters along the edge and Messaging picked out.">
+  </section>
+  <section class="row flip">
+    <div><h2>Only what matters now</h2><p>Your next event, a new message, rain on the way, tomorrow's alarm, or a line of your own. Three at most, and you can slide away any you've finished with. Swipe sideways to look ahead to the next part of your day.</p></div>
+    <img class="phone" loading="lazy" src="ahead.webp" width="720" height="1280" alt="Looking ahead to tonight, with a line saying Swim with the kids, tomorrow at 09:30.">
+  </section>
+</div>
+
+<section class="pro" id="pro"><div class="wide">
+  <div class="intro"><h2>Northglow Pro</h2><p>Every Pro feature is included for your first 14 days, with no card needed. After that, Pro is a single payment, not a subscription. The home screen stays yours either way.</p></div>
+  <div class="row">
+    <div><h2>A home screen for each part of life</h2><p>Routines bring their own icons, lines and sky for the gym, the school run or winding down. Add a checklist to tick off, fresh every time. Then they put themselves away.</p></div>
+    <img class="phone" loading="lazy" src="routine.webp" width="720" height="1280" alt="The home screen during a gym routine, with an amber and violet sky and Gym until 19:00 under the date.">
+  </div>
+  <div class="row flip">
+    <div><h2>A moment to think</h2><p>Choose the apps that pull you in. Before one opens, Pause gives you a few quiet seconds to decide whether you meant to.</p></div>
+    <img class="phone" loading="lazy" src="pause.webp" width="720" height="1280" alt="The pause screen: a ring of light around an app's icon, with buttons for Not now and Open anyway.">
+  </div>
+  <ul class="list">
+    <li><b>Work hours</b>Work apps and messages while you work, gone when you finish or take time off.</li>
+    <li><b>Do Not Disturb by itself</b>On for work, meetings or a routine, and off again after.</li>
+    <li><b>Different lines through the day</b>Three of your choice for each part of it, with as many of your own as you like.</li>
+    <li><b>Eight sky colours</b>Pick one for work and one for each routine.</li>
+  </ul>
+</div></section>
+
+<section class="wide calm">
+  <h2>Your day stays on your phone</h2>
+  <p>No accounts, no adverts and no tracking. Your calendar, notifications and habits are never sent anywhere. If you turn on weather, only your approximate location goes to the forecast service, or you can choose a town instead.</p>
+  <p><a href="privacy.html">Read the privacy policy</a></p>
+</section>
+</main>
+<footer><div class="wide"><span>Northglow is made by Northfire in the UK.</span><a href="mailto:northfire.apps@gmail.com">northfire.apps@gmail.com</a></div></footer>
+<script src="sky.js"></script>
+</body>
+</html>
